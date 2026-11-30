@@ -225,3 +225,7 @@ A primeira versão (Sprint 1) foi feita em React, num repositório que foi exclu
 
 - **Thiago Paes de Barros Costa** ([github.com/th1agopaes](https://github.com/th1agopaes)): gestão do projeto, requisitos, modelagem, arquitetura e desenvolvimento.
 - **Mônica Diglianne Paes de Barros Costa:** validação do produto, demonstração de uso e elaboração das questões e respostas (Engenharia de Software e Extensão I).
+
+## Licença
+
+Distribuído sob a [licença MIT](LICENSE).
