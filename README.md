@@ -209,6 +209,7 @@ O mapa completo está em [`docs/README.md`](docs/README.md). Os principais docum
 - [ADR 0003: perfis de usuário em tabela única com modelos proxy](docs/arquitetura/adr/0003-perfis-de-usuario-em-tabela-unica.md)
 - [ADR 0004: containers com PostgreSQL, Gunicorn e WhiteNoise](docs/arquitetura/adr/0004-postgresql-e-containers.md)
 - [ADR 0005: monitoramento com Prometheus e Grafana](docs/arquitetura/adr/0005-monitoramento-com-prometheus-e-grafana.md)
+- [ADR 0006: monólito modular, sem microsserviços](docs/arquitetura/adr/0006-monolito-modular-primeiro.md)
 
 ## Contexto acadêmico
 

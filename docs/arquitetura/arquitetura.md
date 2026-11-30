@@ -190,3 +190,4 @@ flowchart LR
 | [0003](adr/0003-perfis-de-usuario-em-tabela-unica.md) | Representar os perfis de usuário em uma tabela única, com modelos proxy |
 | [0004](adr/0004-postgresql-e-containers.md) | Executar em containers, com PostgreSQL, Gunicorn e WhiteNoise |
 | [0005](adr/0005-monitoramento-com-prometheus-e-grafana.md) | Monitorar a aplicação com Prometheus e Grafana |
+| [0006](adr/0006-monolito-modular-primeiro.md) | Começar por um monólito modular, sem microsserviços |
