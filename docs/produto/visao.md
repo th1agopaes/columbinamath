@@ -62,5 +62,5 @@ A combinação desses recursos também está presente em outras soluções. Port
 
 ## Histórico
 
-- **Sprint 1:** primeira versão em React, no repositório [columbinamath-v1](https://github.com/th1agopaes/columbinamath-v1).
+- **Sprint 1:** primeira versão em React, num repositório que foi excluído ([registro da Sprint 1](../scrum/sprints/sprint-01.md)).
 - **Sprint 2:** migração para Python com Django, mantendo a proposta e o conteúdo da Sprint 1. A decisão está registrada no [ADR 0001](../arquitetura/adr/0001-troca-de-stack-para-django.md).

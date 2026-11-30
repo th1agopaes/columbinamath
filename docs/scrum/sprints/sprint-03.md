@@ -175,7 +175,7 @@ A issue foi reescrita: fica só a verificação automática. A publicação onli
 - [ ] Montar os slides a partir da estrutura indicada pelo professor.
 - [ ] Ensaiar e gravar o vídeo (cerca de 30 minutos).
 - [ ] Adicionar ao README o link do vídeo e a licença; criar a tag `v1.0.0`.
-- [ ] Migrar o registro da Sprint 1 do repositório v1.
+- [x] Migrar o registro da Sprint 1 do repositório v1: o repositório foi excluído, e o [registro foi reconstruído](sprint-01.md) a partir dos documentos atuais.
 
 ### #55 - API REST
 

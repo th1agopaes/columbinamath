@@ -7,7 +7,7 @@
 
 ## Contexto
 
-A Sprint 1 foi desenvolvida no repositório [columbinamath-v1](https://github.com/th1agopaes/columbinamath-v1), com React e JavaScript. Nesta sprint, o projeto passa a usar um novo repositório, organizado com práticas de engenharia de software: TypeScript, documentação em `docs/`, issues, Pull Requests e quadro no GitHub Projects.
+A Sprint 1 foi desenvolvida no repositório `columbinamath-v1`, depois excluído, com React e JavaScript ([registro da Sprint 1](sprint-01.md)). Nesta sprint, o projeto passa a usar um novo repositório, organizado com práticas de engenharia de software: TypeScript, documentação em `docs/`, issues, Pull Requests e quadro no GitHub Projects.
 
 **Mudança durante a sprint (04/11/2026):** a stack foi trocada de TypeScript/React para Python/Django, para que um único projeto atenda também às disciplinas de Engenharia de Software e Programação Web. A decisão está registrada no [ADR 0001](../../arquitetura/adr/0001-troca-de-stack-para-django.md), e as issues #6 e #7 foram reescritas para a nova stack.
 

@@ -24,7 +24,7 @@ Mapa da pasta `docs/`, na ordem em que os assuntos aparecem na apresentação fi
 ## Processo
 
 - [Product Backlog](scrum/product-backlog.md): épicos e histórias de usuário, com MoSCoW e estimativas.
-- [Sprint 2](scrum/sprints/sprint-02.md) e [Sprint 3](scrum/sprints/sprint-03.md): planejamento, replanejamentos, resultado e retrospectiva.
+- [Sprint 1](scrum/sprints/sprint-01.md) (registro reconstruído), [Sprint 2](scrum/sprints/sprint-02.md) e [Sprint 3](scrum/sprints/sprint-03.md): planejamento, replanejamentos, resultado e retrospectiva.
 - [Métricas do projeto](metricas/metricas.md): tamanho, esforço e qualidade.
 
 Os diagramas são escritos em [Mermaid](https://mermaid.js.org/) dentro dos arquivos Markdown, e o GitHub os desenha ao abrir o arquivo.

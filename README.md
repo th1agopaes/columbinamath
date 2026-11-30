@@ -201,6 +201,7 @@ O mapa completo está em [`docs/README.md`](docs/README.md). Os principais docum
 - [Arquitetura (C4)](docs/arquitetura/arquitetura.md)
 - [Diagrama de classes e DER](docs/uml/diagrama-classes.md)
 - [Product Backlog](docs/scrum/product-backlog.md)
+- [Sprint 1](docs/scrum/sprints/sprint-01.md)
 - [Sprint 2](docs/scrum/sprints/sprint-02.md)
 - [Sprint 3](docs/scrum/sprints/sprint-03.md)
 - [Métricas do projeto](docs/metricas/metricas.md)
@@ -218,9 +219,13 @@ Projeto do 5º semestre de Engenharia da Computação do IFMT, Campus Cuiabá, u
 - **Programação Web:** projeto individual.
 - **Engenharia de Software** e **Extensão I:** projeto em dupla.
 
-A primeira versão (Sprint 1, em React) está no repositório [columbinamath-v1](https://github.com/th1agopaes/columbinamath-v1).
+A primeira versão (Sprint 1) foi feita em React, num repositório que foi excluído; o que ela entregou está no [registro da Sprint 1](docs/scrum/sprints/sprint-01.md).
 
 ## Autores
 
 - **Thiago Paes de Barros Costa** ([github.com/th1agopaes](https://github.com/th1agopaes)): gestão do projeto, requisitos, modelagem, arquitetura e desenvolvimento.
 - **Mônica Diglianne Paes de Barros Costa:** validação do produto, demonstração de uso e elaboração das questões e respostas (Engenharia de Software e Extensão I).
+
+## Licença
+
+Distribuído sob a [licença MIT](LICENSE).
