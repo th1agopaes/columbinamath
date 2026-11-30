@@ -219,7 +219,7 @@ Projeto do 5º semestre de Engenharia da Computação do IFMT, Campus Cuiabá, u
 - **Programação Web:** projeto individual.
 - **Engenharia de Software** e **Extensão I:** projeto em dupla.
 
-A primeira versão (Sprint 1, em React) está no repositório [columbinamath-v1](https://github.com/th1agopaes/columbinamath-v1).
+A primeira versão (Sprint 1) foi feita em React, num repositório que foi excluído; o que ela entregou está no [registro da Sprint 1](docs/scrum/sprints/sprint-01.md).
 
 ## Autores
 
