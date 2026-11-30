@@ -203,11 +203,13 @@ O mapa completo está em [`docs/README.md`](docs/README.md). Os principais docum
 - [Product Backlog](docs/scrum/product-backlog.md)
 - [Sprint 2](docs/scrum/sprints/sprint-02.md)
 - [Sprint 3](docs/scrum/sprints/sprint-03.md)
+- [Métricas do projeto](docs/metricas/metricas.md)
 - [ADR 0001: troca da stack para Django](docs/arquitetura/adr/0001-troca-de-stack-para-django.md)
 - [ADR 0002: camada de apresentação na pasta frontend](docs/arquitetura/adr/0002-camada-de-apresentacao-na-pasta-frontend.md)
 - [ADR 0003: perfis de usuário em tabela única com modelos proxy](docs/arquitetura/adr/0003-perfis-de-usuario-em-tabela-unica.md)
 - [ADR 0004: containers com PostgreSQL, Gunicorn e WhiteNoise](docs/arquitetura/adr/0004-postgresql-e-containers.md)
 - [ADR 0005: monitoramento com Prometheus e Grafana](docs/arquitetura/adr/0005-monitoramento-com-prometheus-e-grafana.md)
+- [ADR 0006: monólito modular, sem microsserviços](docs/arquitetura/adr/0006-monolito-modular-primeiro.md)
 
 ## Contexto acadêmico
 
