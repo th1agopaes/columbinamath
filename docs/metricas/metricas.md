@@ -98,7 +98,7 @@ O pre-commit verifica o padrão desde 04/11. O único commit fora do padrão (`c
 
 | Sprint | Período | Planejado | Entregue | Observação |
 |---|---|---|---|---|
-| 1 | Até 07/10/2026 | Não registrado | 10 SP | US01 a US03, no repositório v1, em React ([registro](../scrum/product-backlog.md)) |
+| 1 | Até 07/10/2026 | Não registrado | 10 SP | US01 a US03, no repositório v1, em React ([Sprint 1](../scrum/sprints/sprint-01.md)) |
 | 2 | 10/10 a 09/11/2026 | 24 SP | 14 SP | Troca de stack no meio da sprint ([Sprint 2](../scrum/sprints/sprint-02.md)) |
 | 3 | 10/11 a 07/12/2026 | 50 SP | 40 SP, em 29/11 | Faltam a #49 (5 SP, Must) e a #9 (5 SP, Should) ([Sprint 3](../scrum/sprints/sprint-03.md)) |
 

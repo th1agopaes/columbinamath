@@ -201,6 +201,7 @@ O mapa completo está em [`docs/README.md`](docs/README.md). Os principais docum
 - [Arquitetura (C4)](docs/arquitetura/arquitetura.md)
 - [Diagrama de classes e DER](docs/uml/diagrama-classes.md)
 - [Product Backlog](docs/scrum/product-backlog.md)
+- [Sprint 1](docs/scrum/sprints/sprint-01.md)
 - [Sprint 2](docs/scrum/sprints/sprint-02.md)
 - [Sprint 3](docs/scrum/sprints/sprint-03.md)
 - [Métricas do projeto](docs/metricas/metricas.md)
