@@ -72,13 +72,13 @@ A entrega de Programação Web avalia o código contra a modelagem do sistema (P
 | 9 | #63 | US11 - Acompanhar o desempenho da turma | Must | 3 SP | Concluído |
 | 10 | #46 | Executar a aplicação em containers com PostgreSQL | Must | 5 SP | Concluído |
 | 11 | #47 | Diagramas de casos de uso, classes, arquitetura e BPD | Must | 3 SP | Concluído |
-| 12 | #48 | Métricas do projeto e ADRs pendentes | Must | 2 SP | |
+| 12 | #48 | Métricas do projeto e ADRs pendentes | Must | 2 SP | Concluído |
 | 13 | #49 | Apresentação final: slides, vídeo e versão 1.0 | Must | 5 SP | |
 | 14 | #55 | Expor conteúdos e exercícios por API REST | Must | 3 SP | Concluído |
 | 15 | #9 | US05 - Ordem das operações | Should | 5 SP | |
 | 16 | #74 | Monitorar a aplicação com Prometheus e Grafana | Could | 3 SP | Concluído |
 
-**Total:** 50 SP (42 SP Must, 5 SP Should e 3 SP Could). Concluídos até 26/11: 38 SP.
+**Total:** 50 SP (42 SP Must, 5 SP Should e 3 SP Could). Concluídos até 26/11: 38 SP; até 29/11: 40 SP.
 
 ## Marcos
 
@@ -165,10 +165,10 @@ A issue foi reescrita: fica só a verificação automática. A publicação onli
 
 ### #48 - Métricas e ADRs
 
-- [ ] Registrar as horas por fase da engenharia de software.
-- [ ] Registrar linhas de código, commits, Pull Requests, issues, testes e cobertura.
-- [ ] Registrar os ADRs pendentes: monólito em vez de microsserviços e tabela única para os tipos de usuário.
-- [ ] Preencher ou remover os arquivos vazios de `docs/`.
+- [x] Registrar as horas por fase da engenharia de software ([métricas](../../metricas/metricas.md)).
+- [x] Registrar linhas de código, commits, Pull Requests, issues, testes e cobertura.
+- [x] Registrar os ADRs pendentes: monólito em vez de microsserviços ([ADR 0006](../../arquitetura/adr/0006-monolito-modular-primeiro.md)) e tabela única para os tipos de usuário ([ADR 0003](../../arquitetura/adr/0003-perfis-de-usuario-em-tabela-unica.md)).
+- [x] Preencher ou remover os arquivos vazios de `docs/`: o único que restava era o das métricas.
 
 ### #49 - Apresentação final
 
