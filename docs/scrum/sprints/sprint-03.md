@@ -73,12 +73,12 @@ A entrega de Programação Web avalia o código contra a modelagem do sistema (P
 | 10 | #46 | Executar a aplicação em containers com PostgreSQL | Must | 5 SP | Concluído |
 | 11 | #47 | Diagramas de casos de uso, classes, arquitetura e BPD | Must | 3 SP | Concluído |
 | 12 | #48 | Métricas do projeto e ADRs pendentes | Must | 2 SP | Concluído |
-| 13 | #49 | Apresentação final: vídeo e versão 1.0| Must | 5 SP | Concluído |
+| 13 | #49 | Apresentação final: vídeo e versão 1.0 | Must | 5 SP | Concluído |
 | 14 | #55 | Expor conteúdos e exercícios por API REST | Must | 3 SP | Concluído |
 | 15 | #9 | US05 - Ordem das operações | Should | 5 SP | Devolvido ao Product Backlog |
 | 16 | #74 | Monitorar a aplicação com Prometheus e Grafana | Could | 3 SP | Concluído |
 
-**Total:** 50 SP (42 SP Must, 5 SP Should e 3 SP Could). Concluídos até 26/11: 38 SP; até 29/11: 40 SP; até 06/12 45 SP;
+**Total:** 50 SP (42 SP Must, 5 SP Should e 3 SP Could). Concluídos até 26/11: 38 SP; até 29/11: 40 SP; até 06/12: 45 SP.
 
 ## Marcos
 
