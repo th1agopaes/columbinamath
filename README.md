@@ -6,6 +6,12 @@ Aplicação web para estudantes do Ensino Médio revisarem matemática básica, 
 
 ![Exercício de regra de sinais com o feedback do erro comum e a resolução passo a passo](docs/img/columbinamath-exercicio.png)
 
+## Apresentação final
+
+🎥 [Assistir à apresentação final (Google Drive, 50 min)](https://drive.google.com/file/d/1_T0jvqi7f1nACWFy3DE_RacNNP-pqDRy/view?usp=sharing)
+
+Mônica Diglianne Paes de Barros Costa apresenta a visão do produto e a demonstração de uso; Thiago Paes de Barros Costa apresenta a parte técnica.
+
 ## Funcionalidades
 
 Por perfil de usuário:

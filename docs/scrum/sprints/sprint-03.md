@@ -73,12 +73,12 @@ A entrega de Programação Web avalia o código contra a modelagem do sistema (P
 | 10 | #46 | Executar a aplicação em containers com PostgreSQL | Must | 5 SP | Concluído |
 | 11 | #47 | Diagramas de casos de uso, classes, arquitetura e BPD | Must | 3 SP | Concluído |
 | 12 | #48 | Métricas do projeto e ADRs pendentes | Must | 2 SP | Concluído |
-| 13 | #49 | Apresentação final: slides, vídeo e versão 1.0 | Must | 5 SP | |
+| 13 | #49 | Apresentação final: vídeo e versão 1.0 | Must | 5 SP | Concluído |
 | 14 | #55 | Expor conteúdos e exercícios por API REST | Must | 3 SP | Concluído |
-| 15 | #9 | US05 - Ordem das operações | Should | 5 SP | |
+| 15 | #9 | US05 - Ordem das operações | Should | 5 SP | Devolvido ao Product Backlog |
 | 16 | #74 | Monitorar a aplicação com Prometheus e Grafana | Could | 3 SP | Concluído |
 
-**Total:** 50 SP (42 SP Must, 5 SP Should e 3 SP Could). Concluídos até 26/11: 38 SP; até 29/11: 40 SP.
+**Total:** 50 SP (42 SP Must, 5 SP Should e 3 SP Could). Concluídos até 26/11: 38 SP; até 29/11: 40 SP; até 06/12: 45 SP.
 
 ## Marcos
 
@@ -172,9 +172,9 @@ A issue foi reescrita: fica só a verificação automática. A publicação onli
 
 ### #49 - Apresentação final
 
-- [ ] Montar os slides a partir da estrutura indicada pelo professor.
-- [ ] Ensaiar e gravar o vídeo (cerca de 30 minutos).
-- [ ] Adicionar ao README o link do vídeo e a licença; criar a tag `v1.0.0`.
+- [x] Montar o roteiro a partir da estrutura indicada pelo professor (sem slides, decisão de 29/11).
+- [x] Gravar o vídeo: cada autor gravou a própria parte, e as partes foram unidas num único vídeo.
+- [x] Adicionar ao README o link do vídeo e a licença; criar a tag `v1.0.0`.
 - [x] Migrar o registro da Sprint 1 do repositório v1: o repositório foi excluído, e o [registro foi reconstruído](sprint-01.md) a partir dos documentos atuais.
 
 ### #55 - API REST
@@ -197,7 +197,7 @@ Item Could, adicionado em 26/11, depois da modelagem inteira implementada. Dá a
 
 ### #9 - US05 Ordem das operações
 
-Último item da ordem: só começa depois da entrega de Programação Web.
+Devolvido ao Product Backlog pelo plano de contingência (item 1): a sprint priorizou a modelagem inteira, os containers, a API e o monitoramento.
 
 - [ ] Preparar a explicação e conferir os exemplos resolvidos.
 - [ ] Elaborar os exercícios com alternativas baseadas em erros comuns.
@@ -207,6 +207,7 @@ Item Could, adicionado em 26/11, depois da modelagem inteira implementada. Dá a
 ## Fora da Sprint
 
 - US06 - Notação matemática (#10): continua no Product Backlog.
+- US05 - Ordem das operações (#9): devolvida ao Product Backlog.
 - Publicação online da aplicação: a demonstração usa a execução local ou por container.
 - Microsserviços e servidor de front-end separado: não são exigidos; o monólito e a pasta `frontend/` estão registrados nos ADRs.
 
@@ -232,4 +233,4 @@ Um item será considerado "Pronto" quando:
 1. US05 (#9) volta ao Product Backlog.
 2. A US09 (#45) entrega só o resumo por conteúdo, sem os erros comuns mais frequentes.
 3. A API REST (#55) é reduzida a um único recurso somente para leitura (a lista de conteúdos).
-4. Os diagramas (#47) e as métricas (#48) são feitos em paralelo com os slides.
+4. Os diagramas (#47) e as métricas (#48) são feitos em paralelo com o vídeo.
